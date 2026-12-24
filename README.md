@@ -8,9 +8,9 @@ Open `site/index.html` in a browser. No server or installation is required.
 
 ## Edit the content
 
-Update `site/data.js` to change the portfolio text, experience, project, skills, certifications, education, contact information, section labels, or social links.
+Update `site/data.js` to change the portfolio text, competencies, internship, experience, project, skills, certifications, education, interests, contact information, section labels, or social links.
 
-- Set `social.linkedinUrl` and `social.githubUrl` to the profile URLs when available.
+- The LinkedIn profile is set in `social.linkedinUrl`; set `social.githubUrl` if you want to add a GitHub profile.
 - Set a project's `githubUrl` and `demoUrl` to turn its visible placeholders into links.
 - Add your resume PDF at `site/assets/resume.pdf`. The **Download Resume** button already points there.
 

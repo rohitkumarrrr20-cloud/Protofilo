@@ -31,12 +31,13 @@
       ? `<a class="text-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)} <span aria-hidden="true">↗</span></a>`
       : `<span class="link-placeholder" title="${escapeHtml(data.labels.addLink)}">${escapeHtml(label)} <span aria-hidden="true">·</span> <span class="placeholder-hint">${escapeHtml(data.labels.addLink)}</span></span>`;
 
-  const experienceMarkup = data.experience
-    .map(
+  const timelineMarkup = (items) =>
+    items
+      .map(
       (item) => `
-        <article class="timeline-item reveal">
+        <article class="timeline-item${item.date ? "" : " timeline-item-undated"} reveal">
           <div class="timeline-marker" aria-hidden="true"></div>
-          <p class="timeline-date">${escapeHtml(item.date)}</p>
+          ${item.date ? `<p class="timeline-date">${escapeHtml(item.date)}</p>` : ""}
           <div class="timeline-card">
             <p class="card-kicker">${escapeHtml(item.organization)}</p>
             <h3>${escapeHtml(item.role)}</h3>
@@ -45,8 +46,8 @@
             </ul>
           </div>
         </article>`,
-    )
-    .join("");
+      )
+      .join("");
 
   const projectMarkup = data.projects
     .map(
@@ -80,6 +81,10 @@
     )
     .join("");
 
+  const competencyMarkup = data.competencies
+    .map((competency) => `<li>${escapeHtml(competency)}</li>`)
+    .join("");
+
   const certificationMarkup = data.certifications
     .map(
       (item) => `
@@ -103,6 +108,10 @@
           <p class="muted">${escapeHtml(item.institution)}</p>
         </article>`,
     )
+    .join("");
+
+  const interestMarkup = data.interests
+    .map((interest) => `<li>${escapeHtml(interest)}</li>`)
     .join("");
 
   const navigationMarkup = data.navigation
@@ -160,7 +169,7 @@
           <div class="panel-row"><span>${escapeHtml(data.focusPanel.firstLabel)}</span><strong>${escapeHtml(data.focusPanel.firstValue)}</strong></div>
           <div class="panel-divider"></div>
           <div class="panel-row"><span>${escapeHtml(data.focusPanel.secondLabel)}</span><strong>${escapeHtml(data.focusPanel.secondValue)}</strong></div>
-          <div class="panel-bottom"><span>Gudivada, Andhra Pradesh</span><span aria-hidden="true">+</span></div>
+          <div class="panel-bottom"><span>${escapeHtml(data.location)}</span><span aria-hidden="true">+</span></div>
         </aside>
         <a class="scroll-cue" href="#about" aria-label="${escapeHtml(data.labels.scroll)}"><span>${escapeHtml(data.labels.scroll)}</span><span aria-hidden="true">↓</span></a>
       </section>
@@ -169,13 +178,22 @@
         ${sectionHeading(data.sections.about)}
         <div class="about-layout reveal">
           <p class="about-copy">${escapeHtml(data.about)}</p>
-          <div class="about-aside"><span class="aside-mark" aria-hidden="true">01</span><p>Seeking an entry-level role</p></div>
         </div>
+      </section>
+
+      <section class="section-shell content-section" id="competencies" aria-labelledby="competencies-title">
+        ${sectionHeading(data.sections.competencies)}
+        <ul class="competencies-list reveal">${competencyMarkup}</ul>
+      </section>
+
+      <section class="section-shell content-section" id="internship" aria-labelledby="internship-title">
+        ${sectionHeading(data.sections.internship)}
+        <div class="timeline">${timelineMarkup(data.internship)}</div>
       </section>
 
       <section class="section-shell content-section" id="experience" aria-labelledby="experience-title">
         ${sectionHeading(data.sections.experience)}
-        <div class="timeline">${experienceMarkup}</div>
+        <div class="timeline">${timelineMarkup(data.experience)}</div>
       </section>
 
       <section class="section-shell content-section" id="projects" aria-labelledby="projects-title">
@@ -196,6 +214,11 @@
       <section class="section-shell content-section" id="education" aria-labelledby="education-title">
         ${sectionHeading(data.sections.education)}
         <div class="education-grid">${educationMarkup}</div>
+      </section>
+
+      <section class="section-shell content-section" id="interests" aria-labelledby="interests-title">
+        ${sectionHeading(data.sections.interests)}
+        <ul class="competencies-list interests-list reveal">${interestMarkup}</ul>
       </section>
 
       <section class="section-shell content-section contact-section" id="contact" aria-labelledby="contact-title">

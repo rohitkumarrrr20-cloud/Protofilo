@@ -1,13 +1,13 @@
 window.portfolioData = {
   name: "Ch Rohit Kumar",
   title: "Digital Forensics & Cybercrime Investigation",
-  email: "rohitkumarrrr20@gmail.com",
+  email: "chandakarohitkumarrrr22@gmail.com",
   location: "Gudivada, Andhra Pradesh",
   resumePath: "assets/resume.pdf",
   heroEyebrow: "FORENSIC SCIENCE · DIGITAL INVESTIGATION",
   heroCommand: "Digital forensics / Cybercrime investigation",
   description:
-    "Forensic Science graduate pursuing an M.Sc. in Cyber Security & Digital Forensics, with practical exposure to digital evidence handling and cybercrime investigation. Seeking an entry-level role.",
+    "Forensic Science graduate pursuing an M.Sc. in Cyber Security & Digital Forensics, with practical exposure to digital evidence handling and cybercrime investigation. Seeking an entry-level digital forensics or cybercrime investigation role.",
   focusPanel: {
     ariaLabel: "Portfolio focus",
     eyebrow: "PROFILE / 01",
@@ -19,41 +19,55 @@ window.portfolioData = {
   },
   navigation: [
     { id: "about", label: "About" },
+    { id: "competencies", label: "Core Competencies" },
+    { id: "internship", label: "Internship" },
     { id: "experience", label: "Experience" },
     { id: "projects", label: "Projects" },
     { id: "skills", label: "Skills" },
-    { id: "certifications", label: "Certifications" },
+    { id: "certifications", label: "Certifications & Awards" },
     { id: "education", label: "Education" },
+    { id: "interests", label: "Interests" },
     { id: "contact", label: "Contact" },
   ],
   sections: {
     about: { id: "about", eyebrow: "01 / PROFILE", title: "About" },
-    experience: { id: "experience", eyebrow: "02 / FIELD EXPERIENCE", title: "Experience" },
-    projects: { id: "projects", eyebrow: "03 / SELECTED WORK", title: "Projects" },
-    skills: { id: "skills", eyebrow: "04 / CAPABILITIES", title: "Skills" },
-    certifications: { id: "certifications", eyebrow: "05 / CREDENTIALS", title: "Certifications" },
-    education: { id: "education", eyebrow: "06 / ACADEMIC RECORD", title: "Education" },
-    contact: { id: "contact", eyebrow: "07 / GET IN TOUCH", title: "Contact" },
+    competencies: { id: "competencies", eyebrow: "02 / CORE CAPABILITIES", title: "Core Competencies" },
+    internship: { id: "internship", eyebrow: "03 / CYBER CELL", title: "Internship" },
+    experience: { id: "experience", eyebrow: "04 / FIELD EXPERIENCE", title: "Experience" },
+    projects: { id: "projects", eyebrow: "05 / SELECTED WORK", title: "Project" },
+    skills: { id: "skills", eyebrow: "06 / TECHNICAL TOOLKIT", title: "Skills" },
+    certifications: { id: "certifications", eyebrow: "07 / CREDENTIALS", title: "Certifications & Awards" },
+    education: { id: "education", eyebrow: "08 / ACADEMIC RECORD", title: "Education" },
+    interests: { id: "interests", eyebrow: "09 / AREAS OF INTEREST", title: "Interests" },
+    contact: { id: "contact", eyebrow: "10 / GET IN TOUCH", title: "Contact" },
   },
   about:
-    "I am a Forensic Science graduate pursuing an M.Sc. in Cyber Security & Digital Forensics. I have practical exposure to digital evidence handling and cybercrime investigation, and I am seeking an entry-level role.",
-  experience: [
+    "Forensic Science graduate pursuing an M.Sc. in Cyber Security & Digital Forensics, with practical exposure to digital evidence handling and cybercrime investigation. Seeking an entry-level digital forensics or cybercrime investigation role.",
+  competencies: [
+    "Digital Forensics",
+    "Cybercrime Investigation",
+    "Evidence Acquisition & Preservation",
+    "Network Security",
+    "Vulnerability Assessment",
+  ],
+  internship: [
     {
       role: "Cyber Cell Intern, Digital Forensics",
       organization: "Cyber Crime Police Station, Visakhapatnam City Police",
       date: "Jun–Jul 2026",
       details: [
-        "Assisted in cybercrime investigations, evidence collection, preservation and analysis.",
-        "Gained exposure to CDR analysis and case documentation.",
+        "Assisted in investigations, evidence collection, preservation and analysis.",
+        "Practical exposure to CDR analysis and case documentation.",
         "Worked with FTK Imager, Autopsy, Volatility, I-Acuity Fund Trail, Falcon Imager and Tableau Write Blocker.",
-        "Used NCRP and CEIR; learned data request procedures for Instagram and Facebook Law Enforcement Portals.",
-        "Received an internship completion certificate from the Inspector of Police.",
+        "Used NCRP and CEIR; learned data request procedures through Instagram and Facebook Law Enforcement Portals.",
+        "Awarded completion certificate by the Inspector of Police.",
       ],
     },
+  ],
+  experience: [
     {
       role: "Freelance Forensic Investigator",
       organization: "Nexus Forensic",
-      date: "Freelance",
       details: [
         "Forensic scene photography and evidence documentation.",
         "Search, identification, collection and preservation of physical and digital evidence.",
@@ -89,7 +103,7 @@ window.portfolioData = {
   ],
   certifications: [
     {
-      name: "Super 30 Certificate of Excellence",
+      name: "Super 30 Certificate of Excellence (Top 30)",
       issuer: "Code: Breach Offensive Security Training, Secured Bharat Group",
       date: "Dec 2025 – Feb 2026",
     },
@@ -132,9 +146,15 @@ window.portfolioData = {
     },
   ],
   social: {
-    linkedinUrl: "",
+    linkedinUrl: "https://www.linkedin.com/in/rohitk2005",
     githubUrl: "",
   },
+  interests: [
+    "Digital investigations",
+    "Incident response",
+    "Field investigation",
+    "Cyber threat analysis",
+  ],
   labels: {
     resume: "Download Resume",
     contact: "Contact Me",

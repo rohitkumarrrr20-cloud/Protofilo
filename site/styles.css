@@ -557,6 +557,10 @@ html[data-theme="light"] .theme-icon-moon {
   padding-left: 2rem;
 }
 
+.timeline-item-undated {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .timeline-marker {
   position: absolute;
   top: 0.45rem;
@@ -733,6 +737,34 @@ html[data-theme="light"] .theme-icon-moon {
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.competencies-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.competencies-list li {
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg-raised);
+  color: var(--text);
+  font-size: 0.82rem;
+}
+
+.competencies-list li::before {
+  margin-right: 0.5rem;
+  color: var(--accent);
+  content: "+";
+}
+
+.interests-list li {
+  color: var(--muted);
 }
 
 .chip-list li {
