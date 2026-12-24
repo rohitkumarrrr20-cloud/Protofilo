@@ -1,54 +1,26 @@
-# CH Rohit Kumar — Portfolio
+# Ch Rohit Kumar — Portfolio
 
-A responsive, single-page portfolio built with Next.js App Router, TypeScript, Tailwind CSS, and Framer Motion. The production build is a static export for Vercel or GitHub Pages.
+A responsive personal portfolio built with plain HTML, CSS, and vanilla JavaScript. It has no package manager, dependencies, or build step. The site source is in `site/`; all portfolio content is editable in one file: [`site/data.js`](site/data.js).
 
-## Setup
+## Run locally
 
-Use Node.js 20.9 or newer.
+Open `site/index.html` in a browser. No server or installation is required.
 
-```bash
-npm install
-npm run dev
-```
+## Edit the content
 
-Open [http://localhost:3000](http://localhost:3000) while the development server is running.
+Update `site/data.js` to change the portfolio text, experience, project, skills, certifications, education, contact information, section labels, or social links.
 
-## Editing portfolio content
+- Set `social.linkedinUrl` and `social.githubUrl` to the profile URLs when available.
+- Set a project's `githubUrl` and `demoUrl` to turn its visible placeholders into links.
+- Add your resume PDF at `site/assets/resume.pdf`. The **Download Resume** button already points there.
 
-Edit `src/data/content.ts` to update the portfolio copy, skills, tools, education, certifications, workshops, project placeholders, contact details, or social profile URLs. No component edits are needed for content changes.
-
-- Keep `showPhone: false` to omit the phone number from the rendered page. Set it to `true` to display it.
-- Replace the LinkedIn, GitHub, TryHackMe, and HackTheBox URL placeholders when those profile URLs are available.
-- Add certificate verification URLs to the corresponding `verifyUrl` fields.
-- Add real project details and a GitHub URL when ready; the current project cards are clearly labelled placeholders.
-- Replace `siteUrl` with the deployed canonical site URL for correct sitemap and Open Graph URLs.
-
-## Resume
-
-Add the resume PDF at `public/resume.pdf`. The hero's **Download Resume** link points to this file.
-
-## Production build
-
-```bash
-npm run typecheck
-npm run build
-```
-
-The static site is written to `out/`.
-
-## Deploy to Vercel
-
-1. Import the repository into Vercel.
-2. Keep the framework preset as **Next.js** and the build command as `npm run build`.
-3. Deploy. The static export is generated in `out/`.
-4. Set `siteUrl` in `src/data/content.ts` to the final public URL and redeploy.
+The site starts in dark mode. Visitors can switch to light mode with the theme button. The layout adapts to mobile screens, and animations respect the device's reduced-motion preference.
 
 ## Deploy to GitHub Pages
 
-1. Push the project to a GitHub repository.
-2. In **Settings → Pages**, set the source to **GitHub Actions**.
-3. Add the workflow below as `.github/workflows/deploy.yml`.
-4. Push to the `main` branch. The workflow exports the static site and publishes `out/`.
-5. Set `siteUrl` in `src/data/content.ts` to the GitHub Pages URL and redeploy.
+1. Push the repository to GitHub.
+2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+3. Ensure **Settings → Actions → General → Workflow permissions** allows the workflow to deploy Pages.
+4. Push to the `main` branch, or run **Deploy static portfolio to GitHub Pages** from the **Actions** tab.
 
-The Next.js config detects the repository name in GitHub Actions and applies the correct base path for project sites. Repositories named `username.github.io` are treated as user or organization sites and use the root path. For a project site, set `siteUrl` to the full deployed URL including the repository path (for example, `https://username.github.io/repository-name`).
+The workflow publishes the contents of `site/` directly. It does not install dependencies or run a build. The published address for this repository is `https://rohitkumarrrr20-cloud.github.io/Protofilo/`.

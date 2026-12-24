@@ -1,0 +1,162 @@
+window.portfolioData = {
+  name: "Ch Rohit Kumar",
+  title: "Digital Forensics & Cybercrime Investigation",
+  email: "rohitkumarrrr20@gmail.com",
+  location: "Gudivada, Andhra Pradesh",
+  resumePath: "assets/resume.pdf",
+  heroEyebrow: "FORENSIC SCIENCE · DIGITAL INVESTIGATION",
+  heroCommand: "Digital forensics / Cybercrime investigation",
+  description:
+    "Forensic Science graduate pursuing an M.Sc. in Cyber Security & Digital Forensics, with practical exposure to digital evidence handling and cybercrime investigation. Seeking an entry-level role.",
+  focusPanel: {
+    ariaLabel: "Portfolio focus",
+    eyebrow: "PROFILE / 01",
+    title: "Investigation focus",
+    firstLabel: "FIELD",
+    firstValue: "Digital forensics",
+    secondLabel: "FOCUS",
+    secondValue: "Cybercrime investigation",
+  },
+  navigation: [
+    { id: "about", label: "About" },
+    { id: "experience", label: "Experience" },
+    { id: "projects", label: "Projects" },
+    { id: "skills", label: "Skills" },
+    { id: "certifications", label: "Certifications" },
+    { id: "education", label: "Education" },
+    { id: "contact", label: "Contact" },
+  ],
+  sections: {
+    about: { id: "about", eyebrow: "01 / PROFILE", title: "About" },
+    experience: { id: "experience", eyebrow: "02 / FIELD EXPERIENCE", title: "Experience" },
+    projects: { id: "projects", eyebrow: "03 / SELECTED WORK", title: "Projects" },
+    skills: { id: "skills", eyebrow: "04 / CAPABILITIES", title: "Skills" },
+    certifications: { id: "certifications", eyebrow: "05 / CREDENTIALS", title: "Certifications" },
+    education: { id: "education", eyebrow: "06 / ACADEMIC RECORD", title: "Education" },
+    contact: { id: "contact", eyebrow: "07 / GET IN TOUCH", title: "Contact" },
+  },
+  about:
+    "I am a Forensic Science graduate pursuing an M.Sc. in Cyber Security & Digital Forensics. I have practical exposure to digital evidence handling and cybercrime investigation, and I am seeking an entry-level role.",
+  experience: [
+    {
+      role: "Cyber Cell Intern, Digital Forensics",
+      organization: "Cyber Crime Police Station, Visakhapatnam City Police",
+      date: "Jun–Jul 2026",
+      details: [
+        "Assisted in cybercrime investigations, evidence collection, preservation and analysis.",
+        "Gained exposure to CDR analysis and case documentation.",
+        "Worked with FTK Imager, Autopsy, Volatility, I-Acuity Fund Trail, Falcon Imager and Tableau Write Blocker.",
+        "Used NCRP and CEIR; learned data request procedures for Instagram and Facebook Law Enforcement Portals.",
+        "Received an internship completion certificate from the Inspector of Police.",
+      ],
+    },
+    {
+      role: "Freelance Forensic Investigator",
+      organization: "Nexus Forensic",
+      date: "Freelance",
+      details: [
+        "Forensic scene photography and evidence documentation.",
+        "Search, identification, collection and preservation of physical and digital evidence.",
+        "Packaging, labeling, evidence records and investigation reports.",
+      ],
+    },
+  ],
+  projects: [
+    {
+      name: "AFIS-PS",
+      fullName: "Automated Financial Fraud Identification System",
+      category: "Preventive Forensics",
+      description:
+        "Analyses payment transactions, generates a risk score from time, device and location, and raises alerts.",
+      note: "Includes a sample web app.",
+      githubUrl: "",
+      demoUrl: "",
+    },
+  ],
+  skills: [
+    {
+      group: "Forensics",
+      items: ["Autopsy", "FTK", "Volatility", "Cellebrite UFED", "BelkaGPT"],
+    },
+    {
+      group: "Network & Security",
+      items: ["Wireshark", "Nmap", "Splunk", "Burp Suite", "OpenVAS", "Kali Linux"],
+    },
+    {
+      group: "Techniques",
+      items: ["Disk forensics", "Memory forensics", "Mobile forensics", "Log analysis"],
+    },
+  ],
+  certifications: [
+    {
+      name: "Super 30 Certificate of Excellence",
+      issuer: "Code: Breach Offensive Security Training, Secured Bharat Group",
+      date: "Dec 2025 – Feb 2026",
+    },
+    {
+      name: "Certified Red Team Operations Management (CRTOM)",
+      issuer: "Red Team Leaders",
+      date: "2025",
+    },
+    {
+      name: "BelkaGPT: Effective AI in DFIR",
+      issuer: "Belkasoft",
+      date: "2025",
+    },
+    {
+      name: "Digital Forensics Essential",
+      issuer: "Code Red",
+      date: "2023",
+    },
+    {
+      name: "Cyber Forensics",
+      issuer: "Code Red",
+      date: "2024",
+    },
+    {
+      name: "Forensic Ballistics Training",
+      issuer: "Phillaur Police Academy",
+      date: "2024",
+    },
+  ],
+  education: [
+    {
+      degree: "M.Sc. Cyber Security & Digital Forensics",
+      institution: "Aditya University",
+      date: "Pursuing",
+    },
+    {
+      degree: "B.Sc. Forensic Science",
+      institution: "Lovely Professional University",
+      date: "2025",
+    },
+  ],
+  social: {
+    linkedinUrl: "",
+    githubUrl: "",
+  },
+  labels: {
+    resume: "Download Resume",
+    contact: "Contact Me",
+    skip: "Skip to content",
+    home: "home",
+    primaryNavigation: "Primary navigation",
+    menuOpen: "Open navigation menu",
+    menuClose: "Close navigation menu",
+    themeDark: "Switch to light theme",
+    themeLight: "Switch to dark theme",
+    scroll: "Scroll to explore",
+    github: "GitHub",
+    demo: "Demo",
+    email: "Email",
+    location: "Location",
+    linkedin: "LinkedIn",
+    social: "SOCIAL",
+    contactGreeting: "Let’s connect.",
+    contactIntroduction: "For professional inquiries, please get in touch by email.",
+    portfolioFocus: "Portfolio focus",
+    backToTop: "Back to top",
+    addLink: "Add link in site/data.js",
+    footer: "Built with HTML, CSS and vanilla JavaScript.",
+  },
+};
